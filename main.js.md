@@ -1,4 +1,4 @@
-Abdulla J.[https://github.com/SweepCodes]
+[Abdulla J.](https://github.com/SweepCodes)
 
 I started with getting the html element “Search form” with the document.querySelector() object method. And then added an eventListener() to it of type “Submit” along with a searchHandler function that I created in Main.js.
 
