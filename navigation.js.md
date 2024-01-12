@@ -1,3 +1,4 @@
+[Luna B.](https://github.com/lunayr)
 1. First I added the HTML elements for the navigation, navbars for the mobile and an icon to close the menu later. Later, I created an ul list to put the list items of the menu. Inside of each li element, I added a link so with the “href” attribute we could easily visit the other pages.
 
 2. I gave classes to HTML elements because I wanted to toggle classes to hide the elements when the hamburger menu is ON and OFF. I could use ID’s or do the whole navigation with pure CSS but I wanted to make it with Javascript.
