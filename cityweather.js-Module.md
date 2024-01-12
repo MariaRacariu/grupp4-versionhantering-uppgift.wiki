@@ -1,3 +1,5 @@
+Abdulla J.[https://github.com/SweepCodes]
+
 Started with an async fetch function called weatherFetch(country ) to send a get request to the api. The country parameter gets its argument value from the search bar Input inside the form in main.js and replaces the query section of my URL with the help of a template literal. I later then declare my response variable as ”response” and give it the keyword “await”  which means do execute the code until step before is done then I Fetch(url). Here i do an if statement for handling my errors by saying if the response.ok is true which means that i have a response so if that's true then declare my data variable also with the keyword “await” then execute the  json() method on the response.
 
 Which makes the response I get from fetching into a javascript object to later use in my next function. The next function is called displayData(fetchdata) and it does exactly that. it takes in the data made as JS object and displays it in the manner i tell it to.
