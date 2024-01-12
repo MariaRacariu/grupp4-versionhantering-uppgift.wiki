@@ -1,4 +1,5 @@
-Maria R. [https://github.com/MariaRacariu]
+[Maria R.](https://github.com/MariaRacariu)
+
 
 1. First I add an eventListener on the search button which will run the main getCityName() function.
 
