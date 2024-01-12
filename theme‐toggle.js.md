@@ -1,4 +1,4 @@
-Maria R. [https://github.com/MariaRacariu]
+[Maria R.] (https://github.com/MariaRacariu)
 
 (This is an old function I created for fun and we implemented it. I made it specifically to be easily implemented if needed in any of my future projects. The code is not the best )
 
