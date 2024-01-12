@@ -1,4 +1,4 @@
-Luna B.[https://github.com/lunayr]
+[Luna B.](https://github.com/lunayr)
 
 The logo and icons in the footer were dark and they were SVG files. And I was not able to change their colors in CSS, therefore I had to add a function to Maria’s function to style the icons and logo/change with another SVG file. Therefore I made a function called adjustingImg() and added that function inside of toggleTheme().
 
